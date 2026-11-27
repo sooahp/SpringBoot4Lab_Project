@@ -9,7 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.inspirecamp7</groupId>
+<<<<<<< HEAD
 	<artifactId>MySpringBoot4LabProject</artifactId>
+=======
+	<artifactId>MySpringBootProject4</artifactId>
+>>>>>>> 1f830163afe86bd0283771ce0802f2881673ca55
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
@@ -29,6 +33,10 @@
 	<properties>
 		<java.version>17</java.version>
 		<spring-boot-admin.version>4.0.4</spring-boot-admin.version>
+<<<<<<< HEAD
+=======
+        <spring-framework.version>7.0.10</spring-framework.version>
+>>>>>>> 1f830163afe86bd0283771ce0802f2881673ca55
 	</properties>
 	<dependencies>
 		<dependency>
@@ -106,6 +114,7 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+<<<<<<< HEAD
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -114,6 +123,9 @@
         </dependency>
 
     </dependencies>
+=======
+	</dependencies>
+>>>>>>> 1f830163afe86bd0283771ce0802f2881673ca55
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
