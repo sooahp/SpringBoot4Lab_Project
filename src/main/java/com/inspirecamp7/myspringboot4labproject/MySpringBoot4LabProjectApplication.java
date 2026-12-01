@@ -1,4 +1,4 @@
-package com.inspirecamp7.myspringboot4lab;
+package com.inspirecamp7.myspringboot4labproject;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

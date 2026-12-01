@@ -1,4 +1,4 @@
-package com.inspirecamp7.myspringboot4lab.properties;
+package com.inspirecamp7.myspringboot4labproject.properties;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;

@@ -1,4 +1,4 @@
-package com.inspirecamp7.myspringboot4lab;
+package com.inspirecamp7.myspringboot4labproject.config;
 
 public class MyEnvironment {
 

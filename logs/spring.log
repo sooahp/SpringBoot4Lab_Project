@@ -1,0 +1,34 @@
+2026-12-02T01:18:53.005+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.i.m.BookRepositoryTest                 : Starting BookRepositoryTest using Java 17.0.2 with PID 17444 (started by pangy in C:\LG_CNS_07\spring_boot\MySpringBoot4LabProject)
+2026-12-02T01:18:53.021+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.i.m.BookRepositoryTest                 : The following 1 profile is active: "prod"
+2026-12-02T01:18:54.362+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T01:18:54.453+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 1 JPA repository interface.
+2026-12-02T01:18:55.305+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T01:18:55.409+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-02T01:18:56.226+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T01:18:56.269+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2026-12-02T01:18:56.394+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@35c95869
+2026-12-02T01:18:56.394+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2026-12-02T01:18:56.436+09:00  WARN 17444 --- [MySpringBoot4LabProject] [main] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-02T01:18:56.481+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T01:18:57.615+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T01:18:57.710+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T01:18:57.877+09:00  WARN 17444 --- [MySpringBoot4LabProject] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T01:18:58.364+09:00  WARN 17444 --- [MySpringBoot4LabProject] [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-12-02T01:18:58.895+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T01:18:59.386+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T01:18:59.511+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.i.m.BookRepositoryTest                 : Started BookRepositoryTest in 7.106 seconds (process running for 9.741)
+2026-12-02T01:18:59.591+09:00  INFO 17444 --- [MySpringBoot4LabProject] [main] c.i.m.r.MyPropRunner                     : port : 0
+2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.

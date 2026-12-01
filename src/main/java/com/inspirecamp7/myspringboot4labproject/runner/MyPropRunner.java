@@ -1,9 +1,7 @@
 
-package com.inspirecamp7.myspringboot4lab.runner;
+package com.inspirecamp7.myspringboot4labproject.runner;
 
-import com.inspirecamp7.myspringboot4lab.properties.MyPropProperties;
-
-package com.inspirecamp7.myspringboot4lab;
+import com.inspirecamp7.myspringboot4labproject.properties.MyPropProperties;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
