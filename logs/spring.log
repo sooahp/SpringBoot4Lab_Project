@@ -32,3 +32,101 @@
 2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
 2026-12-02T01:19:01.119+09:00  INFO 17444 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2026-12-02T19:34:25.613+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : Starting MySpringBoot4LabProjectApplication using Java 17.0.2 with PID 9220 (C:\LG_CNS_07\spring_boot\MySpringBoot4LabProject\target\classes started by pangy in C:\LG_CNS_07\spring_boot\MySpringBoot4LabProject)
+2026-12-02T19:34:25.622+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : The following 1 profile is active: "prod"
+2026-12-02T19:34:25.667+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-02T19:34:25.667+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-02T19:34:26.505+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T19:34:26.547+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 1 JPA repository interface.
+2026-12-02T19:34:27.149+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T19:34:27.166+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T19:34:27.166+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-02T19:34:27.213+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1546 ms
+2026-12-02T19:34:27.489+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-02T19:34:27.555+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-02T19:34:27.991+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T19:34:28.011+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2026-12-02T19:34:28.063+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@4d32d851
+2026-12-02T19:34:28.064+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2026-12-02T19:34:28.083+09:00  WARN 9220 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-02T19:34:28.101+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T19:34:28.724+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T19:34:28.775+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T19:34:28.854+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T19:34:29.062+09:00  WARN 9220 --- [MySpringBoot4LabProject] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-02T19:34:29.328+09:00  WARN 9220 --- [MySpringBoot4LabProject] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-12-02T19:34:29.536+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***'
+2026-12-02T19:34:29.599+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T19:34:29.681+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T19:34:29.689+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : Started MySpringBoot4LabProjectApplication in 4.527 seconds (process running for 6.636)
+2026-12-02T19:34:29.696+09:00  INFO 9220 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.r.MyPropRunner                     : port : 0
+2026-12-02T19:35:33.399+09:00  INFO 9220 --- [MySpringBoot4LabProject] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T19:35:33.404+09:00  INFO 9220 --- [MySpringBoot4LabProject] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T19:35:33.406+09:00  INFO 9220 --- [MySpringBoot4LabProject] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2026-12-02T19:35:33.560+09:00  WARN 9220 --- [MySpringBoot4LabProject] [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.inspirecamp7.myspringboot4labproject.entity.Book> com.inspirecamp7.myspringboot4labproject.controller.BookRestController.createBook(com.inspirecamp7.myspringboot4labproject.entity.Book)]
+2026-12-02T19:40:28.707+09:00  INFO 9220 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown                 : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-02T19:40:28.813+09:00  INFO 9220 --- [MySpringBoot4LabProject] [tomcat-shutdown] o.s.b.t.GracefulShutdown                 : Graceful shutdown complete
+2026-12-02T19:40:28.817+09:00  INFO 9220 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T19:40:28.820+09:00  INFO 9220 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2026-12-02T19:40:28.822+09:00  INFO 9220 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2026-12-04T22:39:17.468+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : Starting MySpringBoot4LabProjectApplication using Java 17.0.2 with PID 5064 (C:\LG_CNS_07\spring_boot\MySpringBoot4LabProject\target\classes started by pangy in C:\LG_CNS_07\spring_boot\MySpringBoot4LabProject)
+2026-12-04T22:39:17.483+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : The following 1 profile is active: "prod"
+2026-12-04T22:39:17.546+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-04T22:39:17.546+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-04T22:39:19.148+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-04T22:39:19.280+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 104 ms. Found 1 JPA repository interface.
+2026-12-04T22:39:20.501+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-04T22:39:20.525+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-04T22:39:20.525+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-04T22:39:20.618+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3070 ms
+2026-12-04T22:39:21.213+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.jpa                                : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-04T22:39:21.383+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.core                               : HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-04T22:39:22.253+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-04T22:39:22.310+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2026-12-04T22:39:22.427+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@316cf517
+2026-12-04T22:39:22.429+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2026-12-04T22:39:22.491+09:00  WARN 5064 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.deprecation                        : HHH90000025: MariaDBDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-04T22:39:22.523+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.c.pooling                          : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 10.11.18
+	Default catalog/schema: boot_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-04T22:39:23.733+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.h.o.core                               : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-04T22:39:23.823+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:39:23.997+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.d.j.r.q.QueryEnhancerFactories       : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-04T22:39:24.390+09:00  WARN 5064 --- [MySpringBoot4LabProject] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-04T22:39:24.824+09:00  WARN 5064 --- [MySpringBoot4LabProject] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-12-04T22:39:25.153+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mariadb://127.0.0.1/boot_db?user=boot&password=***'
+2026-12-04T22:39:25.268+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.a.e.w.EndpointLinksResolver        : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-04T22:39:25.401+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T22:39:25.416+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.MySpringBoot4LabProjectApplication : Started MySpringBoot4LabProjectApplication in 8.772 seconds (process running for 11.364)
+2026-12-04T22:39:25.433+09:00  INFO 5064 --- [MySpringBoot4LabProject] [restartedMain] c.i.m.r.MyPropRunner                     : port : 0
+2026-12-04T22:39:39.486+09:00  INFO 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T22:39:39.487+09:00  INFO 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-04T22:39:39.491+09:00  INFO 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms
+2026-12-04T22:43:24.699+09:00  WARN 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.inspirecamp7.myspringboot4labproject.controller.dto.BookDTO$BookResponse> com.inspirecamp7.myspringboot4labproject.controller.BookController.createBook(com.inspirecamp7.myspringboot4labproject.controller.dto.BookDTO$BookCreateRequest): [Field error in object 'bookCreateRequest' on field 'title': rejected value []; codes [NotBlank.bookCreateRequest.title,NotBlank.title,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [bookCreateRequest.title,title]; arguments []; default message [title]]; default message [제목은 필수 입력 항목입니다.]] ]
+2026-12-04T22:45:17.967+09:00  WARN 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.inspirecamp7.myspringboot4labproject.exception.BusinessException: 해당 ID의 도서를 찾을 수 없습니다: 999]
+2026-12-04T22:45:28.318+09:00  WARN 5064 --- [MySpringBoot4LabProject] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.inspirecamp7.myspringboot4labproject.exception.BusinessException: 해당 ISBN의 도서를 찾을 수 없습니다: 0000000000000]
+2026-12-04T22:45:42.134+09:00  INFO 5064 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown                 : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-04T22:45:42.333+09:00  INFO 5064 --- [MySpringBoot4LabProject] [tomcat-shutdown] o.s.b.t.GracefulShutdown                 : Graceful shutdown complete
+2026-12-04T22:45:42.342+09:00  INFO 5064 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-04T22:45:42.355+09:00  INFO 5064 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2026-12-04T22:45:42.361+09:00  INFO 5064 --- [MySpringBoot4LabProject] [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
